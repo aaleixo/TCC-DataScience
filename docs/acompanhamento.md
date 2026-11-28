@@ -16,7 +16,8 @@ Atualizado em 28/11/2026. O status das tarefas fica no Linear (projeto P-CON-6, 
 | 24/11/2026 | Resposta do orientador à v1. Token da API recebido; a Sefaz-AL confirma que os dados são públicos e podem ser usados para fins acadêmicos e comerciais, que a API traz a descrição do estabelecimento e, quando existe, a da Sefaz, e que os preços cobrem os últimos 10 dias. Terceira revisão adversarial (Fable). O v0 passa a ser só piloto |
 | 28/11/2026 | 7º cupom de SP (5ª rede): a consulta pública da NFC-e mostra o CPF do consumidor sem máscara |
 | 28/11/2026 | Formulação da abstenção invertida (cobertura fixa, ver abaixo); quarta revisão adversarial (Fable); proposta v2 enviada ao orientador |
-| 28/11/2026 | Notebook da primeira requisição à API (`notebooks/con11_primeira_requisicao.ipynb`), teste técnico do CON-11 |
+| 28/11/2026 | Proposta v2 enviada: `docs/proposta/proposta_v2_enviada_2026-11-28.pdf` |
+| 28/11/2026 | Primeira requisição à API (CON-11): filtro de município obrigatório; `descricaoSefaz` em 80,9% e igual à da loja em 1,1%; `gpc` não separa categorias; 1.541 registros de "FERMENTO" em Maceió em 10 dias. Detalhes em `resultados/testes_tecnicos/api_primeira_requisicao_2026-11-28.md` |
 
 ## Decisões fechadas (proposta v2, enviada em 28/11/2026)
 
