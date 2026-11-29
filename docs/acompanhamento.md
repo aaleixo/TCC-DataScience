@@ -18,6 +18,7 @@ Atualizado em 28/11/2026. O status das tarefas fica no Linear (projeto P-CON-6, 
 | 28/11/2026 | Formulação da abstenção invertida (cobertura fixa, ver abaixo); quarta revisão adversarial (Fable); proposta v2 enviada ao orientador |
 | 28/11/2026 | Proposta v2 enviada: `docs/proposta/proposta_v2_enviada_2026-11-28.pdf` |
 | 28/11/2026 | Primeira requisição à API (CON-11): filtro de município obrigatório; `descricaoSefaz` em 80,9% e igual à da loja em 1,1%; `gpc` não separa categorias; 1.541 registros de "FERMENTO" em Maceió em 10 dias. Detalhes em `resultados/testes_tecnicos/api_primeira_requisicao_2026-11-28.md` |
+| 28–29/11/2026 | DNS do domínio sefaz.al.gov.br fora do ar na noite de 28/11. Segunda rodada em 29/11: máximo de 5.000 registros por página, `dias` até 10, paginação instável (45 repetidos entre as páginas), NCM separa categorias e o termo não, Arapiraca acrescenta 72 raízes de CNPJ. Detalhes em `resultados/testes_tecnicos/api_segunda_rodada_2026-11-29.md` |
 
 ## Decisões fechadas (proposta v2, enviada em 28/11/2026)
 
