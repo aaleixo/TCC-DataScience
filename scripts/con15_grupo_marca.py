@@ -12,7 +12,7 @@ def pares_entre_redes(df, chave):
     return int(c2(df.groupby(chave).size()).sum() - c2(df.groupby(chave + ["raiz"]).size()).sum())
 
 g = it.copy()
-g["p7"] = g["gtin"].str.zfill(13).str[:7]
+g["p7"] = g["gtin"].str.zfill(14).str[1:8]   # corrigido em 18/12 (CON-13): vale para 12, 13 e 14 dígitos
 g["grupo"] = g["p7"] + "|" + g["cat4"]
 
 # Negativos difíceis candidatos: mesmo grupo, redes diferentes, GTINs diferentes
