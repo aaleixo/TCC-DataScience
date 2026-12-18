@@ -17,8 +17,13 @@ moda["redes"] = b.groupby("gtin")["raiz"].nunique()
 moda["cat8"] = moda["ncm8"]
 moda["cat4"] = moda["ncm8"].str[:4]
 cont["ncm4"] = cont["ncm8"].str[:4]
-c4 = cont.groupby(["gtin", "ncm4"])["vendas"].sum().groupby("gtin").max()
-moda["concordancia4"] = c4 / tot
+# Bloco = NCM de 4 dígitos mais frequente do GTIN (somando as vendas de cada NCM4), desempate pelo menor código.
+# Corrigido em 18/12: antes era o NCM8 modal cortado em 4 dígitos (diferia em 10 GTINs).
+c4tab = (cont.groupby(["gtin", "ncm4"])["vendas"].sum().reset_index()
+           .sort_values(["gtin", "vendas", "ncm4"], ascending=[True, False, True]))
+moda4 = c4tab.drop_duplicates("gtin").set_index("gtin")
+moda["cat4"] = moda4["ncm4"]
+moda["concordancia4"] = moda4["vendas"] / tot
 
 it = itens.merge(moda[["cat8", "cat4"]], left_on="gtin", right_index=True, how="left")
 sem_cat = it["cat8"].isna()
